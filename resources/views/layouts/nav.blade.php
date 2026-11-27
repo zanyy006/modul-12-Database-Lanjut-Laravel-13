@@ -16,6 +16,10 @@
             <ul class="navbar-nav flex-row flex-wrap">
                 <li class="nav-item col-2 col-md-auto"><a href="{{ route('home') }}" class="nav-link @if($currentRouteName == 'home') active @endif">Home</a></li>
                 <li class="nav-item col-2 col-md-auto">
+                    <a href="{{ route('welcome') }}"
+                        class="nav-link @if($currentRouteName == 'welcome') active @endif">Welcome</a>
+                </li>
+                <li class="nav-item col-2 col-md-auto">
                     <a href="{{ route('employees.index') }}"
                         class="nav-link @if(str_starts_with($currentRouteName, 'employees.')) active @endif">
                         Employee
